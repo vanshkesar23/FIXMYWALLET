@@ -1,8 +1,20 @@
 # FixMyWallet
 
-FixMyWallet is a gamified personal-finance investigation experience.
+**A gamified personal-finance investigation experience** — built to make Gen Z spending awareness feel less boring and a lot more honest.
 
-## Project structure
+## About
+
+FixMyWallet turns looking at your own spending into an investigation: follow the clues in your transactions, spot where the money actually goes, and take control of your wallet — with a game-like experience instead of boring spreadsheets.
+
+## Tech Stack
+
+- **HTML5** — structure
+- **CSS3** — styling (`css/style.css`)
+- **JavaScript** — app logic (`js/app.js`)
+
+No frameworks, no build step — pure web fundamentals.
+
+## Project Structure
 
 ```text
 FIXMYWALLET/
@@ -18,14 +30,11 @@ FIXMYWALLET/
 └── README.md
 ```
 
-## Run locally
+## Run Locally
 
 Open `index.html` in a browser, or use a local server such as VS Code Live Server.
 
-## Notes
+## Author
 
-- The existing UI and JavaScript behavior were preserved.
-- Inline CSS was moved to `css/style.css`.
-- Inline JavaScript was moved to `js/app.js`.
-- Asset folders are ready for future images/icons.
-- This is an organization/refactor only; it does not convert the project to React or Next.js.
+**Vansh Kesar** — B.Tech AI (CINTEL), SRMIST Kattankulathur
+[Portfolio](https://vanshkesar23.github.io) · [LinkedIn](https://www.linkedin.com/in/vanshkesar/) · [Instagram](https://www.instagram.com/vanshkesar_01)
